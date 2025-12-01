@@ -1,0 +1,149 @@
+#my-heading {
+  color: #5fa35f;
+  text-align: center;
+  font-size: 36px;
+  text-shadow: 1px 1px 2px black;
+    font-family: 'MedievalSharp';
+}
+#textInput {
+    padding: 10px 16px;
+  font-size: 18px;
+  border: none;
+  border-radius: 4px;
+  outline: none;
+  transition: background-color 0.3s ease;
+   background-color: #1e2b1e;
+  color: #a8dba8;
+  width: 300px;
+}
+#addButton {
+    padding: 10px 16px;
+  font-size: 18px;
+  border: none;
+  border-radius: 4px;
+  outline: none;
+  transition: background-color 0.3s ease;
+    background-color: #3a4f3a;
+  color: #a8dba8;
+  cursor: pointer;
+}
+#container {
+ display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px;
+  gap: 12px;
+}
+
+ .centered-div {
+  border: 1px solid #5fa35f;
+  background-color: #1e2b1e;
+  color: #c0d6c0;
+  padding: 10px 30px;
+  margin: 6px auto;
+  text-align: center;
+  font-size: 24px;
+  max-width: 90%;
+  word-wrap: break-word;
+  border-radius: 6px;
+  box-shadow: 0 0 10px #5fa35f33;
+  font-family: 'Cormorant Garamond';
+}
+#blocksWrapper {
+   display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  margin-top: 20px;
+  animation: pulseGlow 3s infinite;
+  background-color: #111111;   /* тёмно-серый блок */
+  border: 2px solid #5fa35f;   /* тёмно-зелёная рамка */
+  border-radius: 8px;
+  padding: 20px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+#blocksWrapper:empty {
+  display: none;
+}
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Georgia', serif;
+  background-color: #0b0f0a; 
+  color: #c0d6c0;
+  background-image: url('backgrton.png');
+  background-size: cover;  
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-color: #000000;
+}
+#addButton:hover {
+  background-color: #5fa35f;
+  color: #0b0f0a;
+}
+#top-controls {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  padding: 20px;
+  background-color: #0b0f0a;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: none;
+  box-shadow: none;
+   border-bottom: 0px solid transparent;
+}
+.delete-button {
+  margin-left: 12px;
+  background-color: transparent;
+  border: none;
+  color: #5fa35f;
+  font-size: 20px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.delete-button:hover {
+  color: #ff4444;
+}
+.edit-button {
+  background-color: transparent;   
+  color: #5fa35f;                  
+  border: 0px solid #5fa35f;
+  font-size: 16px;    
+  border-radius: 4px;
+  padding: 6px 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-left: 16px;
+}
+.edit-button:hover {
+  background-color: #5fa35f;       
+  color: #0b0f0a;                  
+}
+.edit-input {
+  background-color: #0b0f0a;       
+  color: #5fa35f;                  
+  border: 1px solid #5fa35f;      
+  border-radius: 4px;
+  padding: 4px 6px;
+  font-size: 14px;
+  outline: none;
+}
+.edit-input:focus {
+  border-color: #5fa35f;           
+  background-color: #111111;      
+}
+@keyframes pulseGlow {
+  0% {
+    box-shadow: 0 0 6px #5fa35f;
+  }
+  50% {
+    box-shadow: 0 0 16px #5fa35f;
+  }
+  100% {
+    box-shadow: 0 0 6px #5fa35f;
+  }
+}
